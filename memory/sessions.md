@@ -1,5 +1,12 @@
 # Session History
 
+## Session 44 -- 2026-12-09
+
+Setup refresh after ~7 month break (no project code changed):
+- Model references updated to Claude 5 generation (Fable 5.2 / Opus 5.5 / Sonnet 5.5 / Haiku 5.5)
+- Global routing default changed to /max; switch_model.ps1 updated and fixed
+- Full detail in the Claude auto-memory sessions log
+
 ## Session 40 -- 2026-04-20
 
 Generic Fighting Game (C:\Dev\GenericFightingGame) — combat polish:
