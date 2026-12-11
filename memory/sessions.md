@@ -1,5 +1,12 @@
 # Session History
 
+## Session 45 -- 2026-12-10
+
+Planning only (no code): auto-cut hour-long Minecraft recordings to speaking parts.
+- Python + ffmpeg script in scripts/, outputs cut MP4 for CapCut (CapCut has no API)
+- Uses mic track if separate, else Silero VAD speech detection
+- Waiting on a sample recording (user fetching a USB) and OBS track setup info
+
 ## Session 44 -- 2026-12-09
 
 Setup refresh after ~7 month break (no project code changed):
