@@ -1,5 +1,13 @@
 # Session History
 
+## Session 47 -- 2026-12-29
+
+PC troubleshooting (no project code changed): Revolution Macro GPU popup, continued.
+- Every GPU device loss in the macro logs hit its DirectML detection models, which share the integrated GPU with Roblox
+- REVOLUTION_GPU_MODE=off does not work on Windows (removed)
+- Set user env var REVOLUTION_DML_ADAPTER=1 (software adapter) -- UNTESTED, user is rebooting to try it
+- Next: check the newest macro log for dml_adapter=1 and the detection rate; fallback is a non-AI gather pattern
+
 ## Session 46 -- 2026-12-29
 
 PC troubleshooting (no project code changed): Revolution Macro "Graphics driver stopped responding".
