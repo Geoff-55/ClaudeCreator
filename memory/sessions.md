@@ -1,5 +1,12 @@
 # Session History
 
+## Session 46 -- 2026-12-29
+
+PC troubleshooting (no project code changed): Revolution Macro "Graphics driver stopped responding".
+- Real GPU timeouts (LiveKernelEvent 141) on both the old and new AMD drivers
+- Likely trigger: AI Gather detection (DirectML) sharing the integrated GPU with Roblox (not proven)
+- User to test lower-load macro settings; full detail in the Claude auto-memory sessions log
+
 ## Session 45 -- 2026-12-10
 
 Planning only (no code): auto-cut hour-long Minecraft recordings to speaking parts.
